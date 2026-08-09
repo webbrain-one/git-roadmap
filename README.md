@@ -1,3 +1,5 @@
+
+
 # 🗺️ Git & GitHub Roadmap
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -82,7 +84,8 @@ Se você quer ajudar a melhorar este roadmap:
 2. Crie uma branch (`git checkout -b minha-sugestao`)
 3. Faça as alterações
 4. Commit seguindo boas práticas ([Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/))
-5. Abra um **PR/MR** 🚀
+5. Envie as alterações para o repositório remoto (`git push origin minha-sugestao`)
+6. Abra um **PR/MR** 🚀
 
 Veja mais detalhes em [CONTRIBUTING.md](CONTRIBUTING.md).
 
